@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MANASI'S MIDNIGHT UNIVERSE — PERSONALISATION FILE
+   Mansi'S MIDNIGHT UNIVERSE — PERSONALISATION FILE
    --------------------------------------------------------------------------
    This is the ONLY file you need to edit to personalise the website.
    Change any text inside the quotes. Keep the commas and brackets as they are.
@@ -35,20 +35,20 @@ window.SITE_CONFIG = {
   thenNow: {
     chapter: "Prologue · The Girl Behind the Madness",
     titleStart: "Meet",
-    titleHighlight: "Manasi ♡",
+    titleHighlight: "Mansi ♡",
     lead: "From a little angel to our campus Lady Gaga...",
     then: {
       src: "assets/images/gallery/mansi-baby.jpeg",
-      label: "Then · The Little Manasi",
+      label: "Then · The Little Mansi",
       caption: "Already planning the chaos",
-      alt: "Manasi as a baby",
+      alt: "Mansi as a baby",
       position: "50% 35%",
     },
     now: {
       src: "assets/images/gallery/mansi-now.jpeg",
       label: "Now · Her Highness",
       caption: "Same spark, bigger crown",
-      alt: "Manasi today",
+      alt: "Mansi today",
       position: "50% 25%",
     },
     quote: "Some things change, but that little spark stays forever.",
@@ -154,7 +154,7 @@ window.SITE_CONFIG = {
       { tag: "Case #006", title: "Unforgettable Moments", caption: "Too many to list, too good to forget. Edit this card with your favourite one." },
     ],
     randomNonsense: [
-      "\"I'm not angry.\" — Manasi, visibly angry",
+      "\"I'm not angry.\" — Mansi, visibly angry",
       "\"Wait, wait, wait... BILLI!\" — every conversation, ever",
       "\"You're so annoying.\" — translation: I love you",
       "\"Okay last photo.\" — 47 photos ago",
@@ -180,7 +180,7 @@ window.SITE_CONFIG = {
   /* ---------- Section 8 · The letter ----------
      Each item in "paragraphs" becomes a new paragraph.                      */
   letter: {
-    greeting: "Dear Manasi,",
+    greeting: "Dear Mansi,",
     paragraphs: [
       "Who knew that someone entering my life just a year ago would become such an important part of it?",
       "Sometimes you're my best friend, sometimes my sister, sometimes the biggest headache, and sometimes the person who makes everything feel a little easier.",
@@ -197,7 +197,7 @@ window.SITE_CONFIG = {
   finale: {
     candles: 5,
     wishPrompt: "Close your eyes, make a wish, and blow out the candles (tap each flame).",
-    title: "Happy Birthday, Manasi! ❤️",
+    title: "Happy Birthday, Mansi! ❤️",
     message: "One year of friendship, countless memories, unlimited madness.",
     toast: "Here's to many more chapters together!",
     closing: "Made with love, just for you.",
