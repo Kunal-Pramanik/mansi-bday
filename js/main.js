@@ -173,7 +173,53 @@
     };
     spawn();
   }
+  /* ==================================================================
+     2½ · THEN & NOW
+     ================================================================== */
+  function initThenNow() {
+    const T = C.thenNow, sec = $("#thennow");
+    if (!T) { sec.hidden = true; return; }
 
+    setText("#tnChapter", T.chapter);
+    $("#tnTitle").innerHTML = `${esc(T.titleStart)} <em>${esc(T.titleHighlight)}</em>`;
+    setText("#tnLead", T.lead);
+    setText("#tnQuote", T.quote);
+
+    const frame = (p, kind, i) => `
+      <figure class="tn-frame tn-frame--${kind}" data-reveal style="--i:${i}">
+        <button class="tn-frame__arch" type="button" aria-label="${esc(p.label)}">
+          <span class="tn-frame__img">
+            <img src="${esc(p.src)}" alt="${esc(p.alt)}" decoding="async"
+                 style="object-position:${esc(p.position || "50% 30%")}" />
+          </span>
+        </button>
+        <figcaption>
+          <span class="tn-frame__label">${esc(p.label)}</span>
+          <span class="tn-frame__cap script">${esc(p.caption)}</span>
+        </figcaption>
+      </figure>`;
+
+    const bridge = `
+      <div class="tn-bridge" aria-hidden="true" data-reveal style="--i:1">
+        <span class="tn-bridge__line"></span>
+        <span class="tn-bridge__heart">♥</span>
+        <span class="tn-bridge__text">grew into</span>
+        <span class="tn-bridge__line"></span>
+      </div>`;
+
+    $("#tnStage").innerHTML = frame(T.then, "then", 0) + bridge + frame(T.now, "now", 2);
+    $$("#tnStage img").forEach(safeImg);
+
+    const msgs = T.tapMessages && T.tapMessages.length ? T.tapMessages : ["✨"];
+    $$("#tnStage .tn-frame__arch").forEach((btn) =>
+      btn.addEventListener("click", (e) => {
+        const r = btn.getBoundingClientRect();
+        FX.burst(e.clientX || r.left + r.width / 2, e.clientY || r.top + r.height / 2, 32);
+        SFX.twinkle();
+        toast(pick(msgs));
+      })
+    );
+  }
   /* ==================================================================
      3 · GALLERY + LIGHTBOX
      ================================================================== */
@@ -625,7 +671,7 @@
 
   /* ---------- Boot ---------- */
   function boot() {
-    initOpening(); initHero(); initGallery(); initPersonalities(); initKingdom();
+        initOpening(); initHero(); initThenNow(); initGallery(); initPersonalities(); initKingdom();
     initChaos(); initAlways(); initLetter(); initMusic(); initFinale(); initGlobal();
     if (reduceMotion) $$("[data-reveal]").forEach((el) => el.classList.add("is-visible"));
   }
