@@ -1,0 +1,2 @@
+Put your song here (mp3 recommended), then set music.src in js/config.js.
+birthday-music-box.mp3 is an original music-box arrangement of Happy Birthday (public-domain melody) made for this site.

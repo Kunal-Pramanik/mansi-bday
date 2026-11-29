@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Manasi's Midnight Universe ✦ Happy Birthday</title>
+  <meta name="description" content="A midnight universe made just for Manasi — happy birthday, BilliGami Devi." />
+  <meta name="theme-color" content="#07040f" />
+  <meta property="og:title" content="Someone special has a universe waiting for her..." />
+  <meta property="og:description" content="A little midnight universe, made with love." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-locked">
+  <a class="skip-link" href="#home">Skip to the birthday</a>
+
+  <!-- Shared SVG definitions (gradients reused by inline graphics) -->
+  <svg class="sr-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff3c4" />
+        <stop offset=".45" stop-color="#e2bf62" />
+        <stop offset="1" stop-color="#b8892b" />
+      </linearGradient>
+      <linearGradient id="heartGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe9a8" />
+        <stop offset="1" stop-color="#c99a32" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Background layers -->
+  <div class="nebula" aria-hidden="true"><span></span><span></span><span></span></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="parade" class="parade" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ===================== SECTION 1 · OPENING ===================== -->
+  <section id="opening" class="opening" aria-labelledby="openingText">
+    <div class="opening__rays" aria-hidden="true"></div>
+    <div class="invite" id="invite" aria-hidden="true">
+      <div class="invite__back"></div>
+      <div class="invite__card"><span class="script">for you</span></div>
+      <div class="invite__front"></div>
+      <div class="invite__flap"></div>
+      <div class="invite__seal"><span>M</span></div>
+    </div>
+    <p class="opening__text" id="openingText">Someone special has a universe waiting for her...</p>
+    <button class="btn btn--gold btn--lg opening__btn" id="enterBtn" type="button">
+      <span class="btn__label" id="enterLabel">Enter Your Universe</span>
+      <span class="btn__shine" aria-hidden="true"></span>
+    </button>
+    <p class="opening__hint" aria-hidden="true">sound on for the full experience ♪</p>
+  </section>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="dots" id="dots" aria-label="Chapters">
+    <ul>
+      <li><a href="#home" data-label="Birthday"><span class="sr-only">Birthday</span></a></li>
+      <li><a href="#memories" data-label="Memories"><span class="sr-only">Memories</span></a></li>
+      <li><a href="#personalities" data-label="Personalities"><span class="sr-only">Personalities</span></a></li>
+      <li><a href="#kingdom" data-label="Cat Kingdom"><span class="sr-only">Cat Kingdom</span></a></li>
+      <li><a href="#chaos" data-label="Our Chaos"><span class="sr-only">Our Chaos</span></a></li>
+      <li><a href="#always" data-label="Always There"><span class="sr-only">Always There</span></a></li>
+      <li><a href="#letter" data-label="The Letter"><span class="sr-only">The Letter</span></a></li>
+      <li><a href="#finale" data-label="Finale"><span class="sr-only">Finale</span></a></li>
+    </ul>
+  </nav>
+
+  <button class="music-fab" id="musicFab" type="button" aria-pressed="false" aria-label="Play music">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="music-fab__label">Music</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <main id="universe" class="universe" inert>
+
+    <!-- ===================== SECTION 2 · LANDING ===================== -->
+    <section id="home" class="hero" aria-labelledby="heroTitle">
+      <div class="hero__hearts" id="hearts" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 class="hero__title" id="heroTitle">
+          <span class="hero__hb" id="heroHeadline">Happy Birthday,</span>
+          <button class="hero__name" id="heroName" type="button" title="Tap me">Manasi</button>
+        </h1>
+        <p class="hero__aka" aria-live="polite">a.k.a. <span id="nickRotator"></span></p>
+        <p class="hero__sub script" id="heroSub"></p>
+        <p class="hero__greet" id="heroGreet"></p>
+        <a class="btn btn--gold btn--lg" href="#memories" id="exploreBtn">
+          <span class="btn__label" id="exploreLabel"></span>
+          <span class="btn__shine" aria-hidden="true"></span>
+        </a>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ===================== SECTION 3 · MEMORIES ===================== -->
+    <section id="memories" class="section memories" aria-labelledby="memTitle">
+      <header class="section__head" data-reveal>
+        <p class="chapter">Chapter I</p>
+        <h2 class="section__title" id="memTitle">One Year, <em>A Thousand Memories</em></h2>
+        <p class="section__lead">Every polaroid holds a little story. Tap one to step inside it.</p>
+      </header>
+      <ul class="gallery" id="gallery"></ul>
+    </section>
+
+    <!-- ===================== SECTION 4 · PERSONALITIES ===================== -->
+    <section id="personalities" class="section persona" aria-labelledby="perTitle">
+      <header class="section__head" data-reveal>
+        <p class="chapter">Chapter II</p>
+        <h2 class="section__title" id="perTitle">The Many Personalities <em>of Manasi</em></h2>
+        <p class="section__lead">One girl. Four modes. Zero warning before switching. Tap a card to activate.</p>
+      </header>
+      <div class="persona__grid" id="personaGrid"></div>
+    </section>
+
+    <!-- ===================== SECTION 5 · CAT KINGDOM ===================== -->
+    <section id="kingdom" class="section kingdom" aria-labelledby="kingTitle">
+      <div class="kingdom__paws" id="paws" aria-hidden="true"></div>
+      <header class="section__head" data-reveal>
+        <p class="chapter">Chapter III · By Royal Decree</p>
+        <h2 class="section__title" id="kingTitle">Welcome to the Kingdom of BilliGami Devi</h2>
+      </header>
+
+      <div class="throne" data-reveal>
+        <div class="throne__banner">
+          <span class="throne__crown" aria-hidden="true">♛</span>
+          <p class="throne__decree script" id="kingDecree"></p>
+        </div>
+        <div class="court" id="court" role="group" aria-label="The royal cats — tap one"></div>
+      </div>
+
+      <div class="herald" data-reveal>
+        <p class="herald__label">📜 Royal Announcement</p>
+        <p class="herald__text" id="heraldText" aria-live="polite"></p>
+        <div class="herald__dots" id="heraldDots" aria-hidden="true"></div>
+      </div>
+
+      <div class="summon" data-reveal>
+        <button class="btn btn--gold btn--lg" type="button" id="summonBtn">
+          <span class="btn__label" id="summonLabel"></span>
+          <span class="btn__shine" aria-hidden="true"></span>
+        </button>
+        <p class="summon__count">Royal subjects summoned: <strong id="catCount">0</strong></p>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 6 · CHAOS ===================== -->
+    <section id="chaos" class="section chaos" aria-labelledby="chaosTitle">
+      <header class="section__head" data-reveal>
+        <p class="chapter">Chapter IV · Classified Files</p>
+        <h2 class="section__title" id="chaosTitle">Our Little <em>Chaos</em></h2>
+        <p class="section__lead">Official records of the sibling department. Handle with care. Contents may cause laughter.</p>
+      </header>
+      <div class="files" id="files"></div>
+
+      <div class="generator" data-reveal>
+        <div class="generator__screen">
+          <p class="generator__label">Random Nonsense Generator™</p>
+          <p class="generator__out" id="nonsense" aria-live="polite">Press the button. Accept the consequences.</p>
+        </div>
+        <div class="meter" aria-hidden="true">
+          <div class="meter__track"><span id="meterFill"></span></div>
+          <p class="meter__label">Chaos level: <strong id="meterLabel">calm (suspicious)</strong></p>
+        </div>
+        <button class="btn btn--ghost" type="button" id="nonsenseBtn">Generate nonsense</button>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 7 · ALWAYS THERE ===================== -->
+    <section id="always" class="section always" aria-labelledby="alwaysTitle">
+      <header class="section__head always__head">
+        <p class="chapter" data-reveal>Chapter V</p>
+        <h2 class="always__title" id="alwaysTitle">Some people don't need years to become family.</h2>
+        <p class="always__msg" id="alwaysMsg" data-reveal></p>
+      </header>
+      <ol class="timeline" id="timeline">
+        <li class="timeline__line" aria-hidden="true"><span id="timelineFill"></span></li>
+      </ol>
+    </section>
+
+    <!-- ===================== SECTION 8 · LETTER ===================== -->
+    <section id="letter" class="section letter" aria-labelledby="letterTitle">
+      <header class="section__head" data-reveal>
+        <p class="chapter">Chapter VI</p>
+        <h2 class="section__title" id="letterTitle">A Letter <em>for Manasi</em></h2>
+        <p class="section__lead">Sealed with love. Open with care.</p>
+      </header>
+      <div class="letter__stage" id="letterStage">
+        <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="paper">
+          <span class="sr-only">Open the letter</span>
+          <span class="envelope__back" aria-hidden="true"></span>
+          <span class="envelope__peek" aria-hidden="true"></span>
+          <span class="envelope__front" aria-hidden="true"></span>
+          <span class="envelope__flap" aria-hidden="true"></span>
+          <span class="envelope__seal" aria-hidden="true">♥</span>
+          <span class="envelope__hint" aria-hidden="true">tap to open</span>
+        </button>
+        <article class="paper" id="paper" hidden>
+          <div class="paper__inner" id="paperInner"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION 9 · FINALE ===================== -->
+    <section id="finale" class="section finale" aria-labelledby="finaleTitle">
+      <div class="balloons" id="balloons" aria-hidden="true"></div>
+      <header class="section__head" data-reveal>
+        <p class="chapter">The Grand Finale</p>
+        <h2 class="section__title" id="finaleTitle">Make a <em>Wish</em></h2>
+        <p class="section__lead" id="wishPrompt"></p>
+      </header>
+
+      <div class="cake-wrap" data-reveal>
+        <div class="cake" id="cake">
+          <div class="candles" id="candles"></div>
+          <div class="cake__tier cake__tier--top"><span class="drip"></span></div>
+          <div class="cake__tier cake__tier--mid"><span class="drip"></span><span class="cake__name" id="cakeName"></span></div>
+          <div class="cake__tier cake__tier--base"><span class="drip"></span></div>
+          <div class="cake__plate"></div>
+        </div>
+        <p class="candle-status" id="candleStatus" aria-live="polite"></p>
+        <div class="finale__controls">
+          <button class="btn btn--ghost" type="button" id="finaleMusic" aria-pressed="false">♪ Play birthday music</button>
+          <button class="btn btn--ghost" type="button" id="relight" hidden>Light the candles again</button>
+        </div>
+      </div>
+
+      <div class="finale__msg" id="finaleMsg" aria-live="polite">
+        <h3 class="finale__title" id="finaleHeading">Happy Birthday, Manasi!</h3>
+        <p class="finale__text" id="finaleText"></p>
+        <p class="finale__toast script" id="finaleToast"></p>
+        <button class="btn btn--gold" type="button" id="celebrateBtn">Celebrate again ✦</button>
+      </div>
+
+      <footer class="footer">
+        <p class="footer__love script" id="closing"></p>
+        <p class="footer__secret">psst… try typing <kbd>billi</kbd> anywhere</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lbCaption">
+    <div class="lightbox__frame">
+      <button class="lightbox__close" type="button" id="lbClose" aria-label="Close memory">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" id="lbPrev" aria-label="Previous memory">‹</button>
+      <figure class="lightbox__figure">
+        <img id="lbImg" src="assets/images/gallery/memory-01.svg" alt="" />
+        <figcaption>
+          <span class="lightbox__date" id="lbDate"></span>
+          <strong class="lightbox__caption" id="lbCaption"></strong>
+          <span class="lightbox__story" id="lbStory"></span>
+          <span class="lightbox__count" id="lbCount"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" id="lbNext" aria-label="Next memory">›</button>
+    </div>
+  </dialog>
+
+  <audio id="music" preload="none" loop></audio>
+
+  <script src="js/config.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

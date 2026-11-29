@@ -1,0 +1,3 @@
+Put your photos here (jpg / png / webp).
+Then update the "photos" list in js/config.js with the new file names.
+The memory-XX.svg files are placeholders - delete them once replaced.

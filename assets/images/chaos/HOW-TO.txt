@@ -1,0 +1,2 @@
+Optional photos for the "Our Little Chaos" cards.
+Add  image: "assets/images/chaos/your-file.jpg"  to a chaos item in js/config.js.
