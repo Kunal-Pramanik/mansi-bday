@@ -185,11 +185,12 @@ window.SITE_CONFIG = {
       "Sometimes you're my best friend, sometimes my sister, sometimes the biggest headache, and sometimes the person who makes everything feel a little easier.",
       "Thank you for staying beside me through the happy days, the difficult moments, the festivals, and all the random madness.",
       "Never stop being the crazy, caring, cat-loving person you are.",
-      "And yes, please continue your important national duty of protecting every billi on campus.",
+      "And yes, please continue your important national duty of protecting every billi on your surroundings.",
+      "Just keep in mind always if there is any problem in your life in your future and you feel helpless , teri iss bhai ko yaad krna , I will be there for you 🤗  " 
       "Happy Birthday, BilliGami Devi!",
     ],
     signoff: "With lots of love,",
-    signature: "Your favourite headache ❤️",
+    signature: "Your friend / Brother Kunal ❤️",
   },
 
   /* ---------- Section 9 · Finale ---------- */
