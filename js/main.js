@@ -488,7 +488,24 @@
       tl.appendChild(li);
     });
   }
-
+  /* ==================================================================
+     SLOW-MOTION VIDEO (muted autoplay, only while on screen)
+     ================================================================== */
+  function initVideo() {
+    const V = C.video, sec = $("#slowmo"), vid = $("#slowmoVideo");
+    if (!V || !V.src) { sec.hidden = true; return; }
+    setText("#slowmoEyebrow", V.eyebrow || "");
+    setText("#slowmoCaption", V.caption || "");
+    vid.muted = true;
+    vid.addEventListener("error", () => { sec.hidden = true; }); // bad path → hide instead of showing a broken box
+    let loaded = false;
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) {
+        if (!loaded) { vid.src = V.src; loaded = true; }   // only download when she scrolls near it
+        const p = vid.play(); if (p && p.catch) p.catch(() => {});
+      } else vid.pause();
+    }, { rootMargin: "200px 0px", threshold: 0.15 }).observe(sec);
+  }
   /* ==================================================================
      8 · THE LETTER
      ================================================================== */
@@ -672,7 +689,7 @@
   /* ---------- Boot ---------- */
   function boot() {
         initOpening(); initHero(); initThenNow(); initGallery(); initPersonalities(); initKingdom();
-    initChaos(); initAlways(); initLetter(); initMusic(); initFinale(); initGlobal();
+       initChaos(); initAlways(); initVideo(); initLetter(); initMusic(); initFinale(); initGlobal();
     if (reduceMotion) $$("[data-reveal]").forEach((el) => el.classList.add("is-visible"));
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
