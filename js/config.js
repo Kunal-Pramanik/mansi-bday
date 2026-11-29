@@ -65,25 +65,24 @@ window.SITE_CONFIG = {
      story   → the longer memory shown when the photo is opened
      date    → any text, e.g. "Diwali 2025" (or leave "")
      Add or remove entries freely — the gallery adjusts automatically.     */
-  photos: [
-    { src: "assets/images/gallery/memory-01.svg", caption: "Where it all began", date: "Chapter one",
-      story: "The day a stranger became a friend, and the friend started becoming family. Replace this with the real story." },
-    { src: "assets/images/gallery/memory-02.svg", caption: "Campus wanderings", date: "Somewhere on campus",
+   photos: [
+    { src: "assets/images/gallery/memory-1.jpeg", caption: "Where it all began", date: "Chapter one",
+      story: "The day a stranger became a friend, and the friend started becoming family." },
+    { src: "assets/images/gallery/memory-2.jpeg", caption: "Campus wanderings", date: "Somewhere on campus",
       story: "Endless walks, endless talks, and at least one emergency stop because a cat appeared." },
-    { src: "assets/images/gallery/memory-03.svg", caption: "Festival lights", date: "Festival season",
-      story: "The celebration that felt like home because you made sure I was never celebrating alone." },
-    { src: "assets/images/gallery/memory-04.svg", caption: "Laughing for no reason", date: "Any random day",
+    { src: "assets/images/gallery/memory-3.jpeg", caption: "Festival lights", date: "Festival season",
+      story: "This is the time when you make me feel how important am I to you ,Navratri mai sblog thee but tuu hamesha mere liye wait kiya mujhe call kiya make me feel so emotional yaar ,you made sure I was never celebrating alone 🥺" },
+    { src: "assets/images/gallery/memory-4.jpeg", caption: "Laughing for no reason", date: "Any random day",
       story: "Nobody remembers what was funny. Everybody remembers how hard we laughed." },
-    { src: "assets/images/gallery/memory-05.svg", caption: "Chai & chaos", date: "Late evening",
+    { src: "assets/images/gallery/memory-5.jpeg", caption: "Chai & chaos", date: "Late evening",
       story: "Deep conversations, terrible jokes and one cup of chai too many." },
-    { src: "assets/images/gallery/memory-06.svg", caption: "The cat sighting", date: "Field report",
+    { src: "assets/images/gallery/memory-6.jpeg", caption: "The cat sighting", date: "Field report",
       story: "Exhibit A of BilliGami Devi abandoning all conversation the moment a billi walked past." },
-    { src: "assets/images/gallery/memory-07.svg", caption: "Through the tough days", date: "When it mattered",
+    { src: "assets/images/gallery/memory-7.jpeg", caption: "Through the tough days", date: "When it mattered",
       story: "The days that were hard, and the person who made them bearable." },
-    { src: "assets/images/gallery/memory-08.svg", caption: "Many more to come", date: "To be continued",
-      story: "An empty frame for all the memories we haven't made yet." },
+    { src: "assets/images/gallery/memory-8.jpeg", caption: "Many more to come", date: "To be continued",
+      story: "To all the memories we haven't made yet." },
   ],
-
   /* ---------- Section 4 · The many personalities ---------- */
   personalities: [
     {
