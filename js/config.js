@@ -25,7 +25,7 @@ window.SITE_CONFIG = {
   landing: {
     eyebrow: "Tonight the stars are celebrating",
     headline: "Happy Birthday,",
-    subline: "To my favourite human, my partner in madness, my unofficial sister.",
+    subline: "To my closest friend cum bestie cum unofficial sister 🥰",
     greeting:
       "Another trip around the sun for the girl who turns ordinary campus walks into cat-spotting expeditions and ordinary days into stories worth keeping.",
     button: "Explore Our Memories",
