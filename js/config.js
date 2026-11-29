@@ -17,8 +17,8 @@ window.SITE_CONFIG = {
 
   /* ---------- Section 1 · Opening ---------- */
   opening: {
-    text: "Someone special has a universe waiting for her...",
-    button: "Enter Your Universe",
+    text: "A year ago, you were just a stranger. Today, you're one of my favourite people.",
+    button: "Open Your Little World ♡",
   },
 
   /* ---------- Section 2 · Landing ---------- */
