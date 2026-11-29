@@ -31,6 +31,34 @@ window.SITE_CONFIG = {
     button: "Explore Our Memories",
   },
 
+  /* ---------- Section 2½ · Then & Now ---------- */
+  thenNow: {
+    chapter: "Prologue · The Girl Behind the Madness",
+    titleStart: "Meet",
+    titleHighlight: "Manasi ♡",
+    lead: "From a little angel to our campus Lady Gaga...",
+    then: {
+      src: "assets/images/gallery/mansi-baby.jpeg",
+      label: "Then · The Little Manasi",
+      caption: "Already planning the chaos",
+      alt: "Manasi as a baby",
+      position: "50% 35%",
+    },
+    now: {
+      src: "assets/images/gallery/mansi-now.jpeg",
+      label: "Now · Her Highness",
+      caption: "Same spark, bigger crown",
+      alt: "Manasi today",
+      position: "50% 25%",
+    },
+    quote: "Some things change, but that little spark stays forever.",
+    tapMessages: [
+      "Same smile, more chaos 😄",
+      "Cuteness level: unchanged since birth ✨",
+      "Even then, the cats knew. 🐈",
+      "Lady Gaga energy detected at age 1 👑",
+    ],
+  },
   /* ---------- Section 3 · Photo gallery ----------
      src     → path to your photo (jpg / png / webp / svg all work)
      caption → the short title under the polaroid
