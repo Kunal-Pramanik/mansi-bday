@@ -194,7 +194,16 @@
         <li class="timeline__line" aria-hidden="true"><span id="timelineFill"></span></li>
       </ol>
     </section>
-
+    <!-- ===================== SLOW-MOTION VIDEO ===================== -->
+    <section id="slowmo" class="section slowmo" aria-label="A slow-motion moment">
+      <div class="slowmo__frame" data-reveal>
+        <video class="slowmo__video" id="slowmoVideo" muted loop playsinline preload="metadata"></video>
+        <div class="slowmo__overlay">
+          <p class="chapter" id="slowmoEyebrow"></p>
+          <p class="slowmo__caption script" id="slowmoCaption"></p>
+        </div>
+      </div>
+    </section>
     <!-- ===================== SECTION 8 · LETTER ===================== -->
     <section id="letter" class="section letter" aria-labelledby="letterTitle">
       <header class="section__head" data-reveal>
