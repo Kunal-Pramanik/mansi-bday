@@ -11,14 +11,14 @@
 
 window.SITE_CONFIG = {
   /* ---------- Who is this for ---------- */
-  name: "Manasi",
+  name: "Mansi",
   fromName: "Your favourite headache",          // shown in the letter & footer
   nicknames: ["Lady Gaga", "Billi o ki Mata", "BilliGami Devi"],
 
   /* ---------- Section 1 · Opening ---------- */
   opening: {
     text: "A year ago, you were just a stranger. Today, you're one of my favourite people.",
-    button: "Open Your Little World ♡",
+    button: "Open Your Little Surprise ♡",
   },
 
   /* ---------- Section 2 · Landing ---------- */
