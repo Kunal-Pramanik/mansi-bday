@@ -175,7 +175,12 @@ window.SITE_CONFIG = {
       { title: "On the random everyday", text: "Ordinary walks, ordinary chai, ordinary days — made extraordinary just by having you around." },
     ],
   },
-
+   /* ---------- Slow-motion video ---------- */
+  video: {
+    src: "assets/images/gallery/mansi-slowmo.mp4",
+    eyebrow: "A moment, slowed down",
+    caption: "Some moments deserve to last a little longer ♡",
+  },
   /* ---------- Section 8 · The letter ----------
      Each item in "paragraphs" becomes a new paragraph.                      */
   letter: {
